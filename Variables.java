@@ -4,7 +4,7 @@ public class Variables {
     int age =21;
     String city = "Chhatrapati Sambhajinagar";
     System.out.println(name);
-    System.out.println(city):
+    System.out.println(city);
     System.out.println(age);
   }
 }
